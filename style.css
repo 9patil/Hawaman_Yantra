@@ -1,0 +1,82 @@
+body {
+    background: aqua; /* fallback background color */
+  }
+  
+.condition-img, .rain-chance-img {
+  width: 100%;
+  max-width: 120px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+#temp-header {
+  font-size: clamp(2rem, 10vw, 6rem);
+  font-family: "Oswald", sans-serif;
+  font-weight: 700;
+  margin: 0;
+}
+
+input::placeholder {
+  text-align: center;
+}
+
+.inter-font {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+}
+
+.oswad-font {
+  font-family: "Oswald", sans-serif;
+  font-weight: 700;
+}
+
+.oswad-font-medium {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+}
+
+.oswad-font-light {
+  font-family: "Oswald", sans-serif;
+  font-weight: 300;
+}
+
+.video-bg-wrapper {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -2;
+}
+.video-bg-wrapper video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+.table-responsive {
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  video.bg-video {
+    display: none; /* hide video */
+  }
+
+  body {
+    background: aqua; /* fallback background color */
+  }
+}
